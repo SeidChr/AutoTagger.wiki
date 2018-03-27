@@ -5,7 +5,7 @@ Webservices:
 * * * RequestForUpdate(imageId)
 * n Crawler Service
 * n User Interface Server
-* * Sends queries against the Database and returns the h-tags
+** Sends queries against the Database and returns the h-tags
 * n Database Server
-* * Handles database requests by user interfaces and crawlsers
+** Handles database requests by user interfaces and crawlsers
 * Application

@@ -9,3 +9,8 @@ Webservices:
   * Can do initial full crawl, update database with new data or fetch certain data later
 * n User Interface Servers
   * Sends queries against the Database and returns the h-tags
+
+To Be Defined:
+* User-Accounts
+* Authentication
+* Payment (bitcoins? :moneybag:)

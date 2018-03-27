@@ -3,7 +3,10 @@ Webservices:
   * tells crawlers which images/hashtags to fetch or update
   * checks the database what needs to be done
   * feeded by crawler (or other) whats new or needs to be crawled
+  * stop working when the queue is full
+    * define when the queue is full
 * 1 Work-Queue-Server (rabbitmq?)
+  * normally easier to write an own little service to handle the messages. other services tend to bring a huge configuration overhead
 * n Worker / Crawler Services
   * works on a queue and feeds its findings in the database
   * Can do initial full crawl, update database with new data or fetch certain data later
